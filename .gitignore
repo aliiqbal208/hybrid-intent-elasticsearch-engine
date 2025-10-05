@@ -1,0 +1,423 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+
+# Virtual env
+venv/
+
+# Environment files
+intent_search_api/.env
+*.pem
+*.crt
+*.key
+
+# Logs
+logs/
+*.log
+
+# Editor/IDE
+.idea/
+*.swp
+*.swo
+
+# Node (if any submodules use it)
+node_modules/
+
+# Local data exports (optional)
+es_export/*.json
+*.db
+*.sqlite
+
+
+# =============================================================================
+# .gitignore for Hybrid Search FastAPI Server
+# =============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# =============================================================================
+# Project Specific
+# =============================================================================
+
+# Logs
+*.log
+logs/
+hybrid_search.log
+hybrid_search_background.log
+server.log
+error.log
+
+# PID files
+*.pid
+server.pid
+
+# Environment variables
+
+# Configuration files with secrets
+config.ini
+secrets.json
+credentials.json
+
+# Elasticsearch
+elasticsearch_data/
+es_data/
+
+# Model files and cache
+models/
+*.model
+*.pkl
+*.joblib
+.cache/
+cache/
+
+# Embeddings cache
+embeddings_cache/
+*.embeddings
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# =============================================================================
+# Deployment and Infrastructure
+# =============================================================================
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Kubernetes
+k8s/
+*.yaml
+*.yml
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Ansible
+*.retry
+
+# Nginx
+nginx.conf
+sites-available/
+sites-enabled/
+
+# Systemd
+*.service
+
+# =============================================================================
+# Data and Database
+# =============================================================================
+
+# Data files
+data/
+*.csv
+*.json
+*.parquet
+*.feather
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Index files
+index/
+indices/
+*.index
+
+# =============================================================================
+# Machine Learning
+# =============================================================================
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Transformers cache
+transformers_cache/
+
+# PyTorch
+*.pth
+*.pt
+
+# TensorFlow
+*.ckpt
+*.meta
+*.index
+*.data-*
+
+# =============================================================================
+# Monitoring and Analytics
+# =============================================================================
+
+# Prometheus
+prometheus_data/
+
+# Grafana
+grafana_data/
+
+# ELK Stack
+elasticsearch/
+logstash/
+kibana/
+
+# =============================================================================
+# Backup and Archive
+# =============================================================================
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Archive files
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# =============================================================================
+# Development and Testing
+# =============================================================================
+
+# Test data
+test_data/
+test_files/
+
+# Performance testing
+load_test_results/
+benchmark_results/
+
+# Documentation build
+docs/_build/
+site/
+
+# =============================================================================
+# Security
+# =============================================================================
+
+# API keys and secrets
+api_keys.txt
+secrets.txt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# SSL certificates
+*.crt
+*.cer
+*.der
+*.p7b
+*.p7r
+*.spc
+
+# =============================================================================
+# Cloud and CI/CD
+# =============================================================================
+
+# AWS
+.aws/
+
+# Google Cloud
+.gcloud/
+
+# Azure
+.azure/
+
+# CI/CD
+.github/workflows/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
+
+# =============================================================================
+# Local Development
+# =============================================================================
+
+# Local configuration
+local_config.py
+local_settings.py
+
+# Development scripts
+dev_scripts/
+local_*
+
+# Personal notes
+notes.md
+TODO.md
+PERSONAL.md
+config.bat
